@@ -1,5 +1,7 @@
 # Governança do GitHub
 
+**Atualização de 30/11/2026:** a frente documental precede a execução técnica ordinária. Não acionar CI ou deploy apenas para reorganizar Markdown. Os requisitos de proteção descritos abaixo são recomendações/fluxo técnico, não prova de ruleset configurado. Usar revisão de diff, validações documentais, branch candidata e registro de evidências. Para integração técnica, verificar gates vigentes e gatilhos; não dispensar testes nem contornar proteção. A criação de PR pode acionar o workflow existente.
+
 ## Fluxo obrigatório
 
 A branch `main` representa o código integrado e não deve receber desenvolvimento direto.
@@ -16,7 +18,7 @@ Toda alteração deve seguir este fluxo:
 
 ## Convenção de branches
 
-Use somente os prefixos abaixo para novas branches:
+Use os prefixos abaixo para novas branches técnicas; preserve as branches documentais existentes e a convenção docs/ quando adotada pelo programa:
 
 - `feature/<descricao>` — novas funcionalidades;
 - `fix/<descricao>` — correções;
@@ -52,7 +54,7 @@ No GitHub, acesse **Settings → Rules → Rulesets → New ruleset → New bran
 - **Require branches to be up to date before merging:** habilitado;
 - não criar bypass permanente para desenvolvimento cotidiano; se um bypass administrativo for necessário para incidente operacional, deve ser excepcional e documentado.
 
-## CI obrigatório
+## CI técnico versionado — não acionar para documentação
 
 O workflow `.github/workflows/ci.yml` executa em `pull_request` e em `push` para `main`:
 

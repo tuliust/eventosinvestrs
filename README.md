@@ -1,5 +1,7 @@
 # Invest RS — Plataforma de Eventos
 
+Comece pelo [índice canônico e instruções permanentes](docs/README.md). Consulte [produto](docs/PRODUTO_E_ESTRATEGIA.md), [arquitetura](docs/ARQUITETURA_TECNICA.md), [banco](docs/BANCO_DE_DADOS.md), [segurança](docs/SEGURANCA_E_PRIVACIDADE.md), [desenvolvimento](docs/GUIA_DESENVOLVIMENTO.md) e [roadmap](docs/consolidacao/ROADMAP.md). [Histórico](docs/historico/README.md) e [auditoria](docs/consolidacao/MAPA_CORRESPONDENCIA.md) preservam os originais.
+
 Aplicação React/TypeScript para gestão de eventos, contatos, inscrições e check-in da Invest RS.
 
 ## Executar o projeto
@@ -43,9 +45,11 @@ pnpm test:e2e
 
 A suíte E2E usa um backend Supabase sintético interceptado pelo Playwright. Nenhuma credencial real ou dado pessoal é necessário para os testes.
 
-O workflow `.github/workflows/ci.yml` executa as mesmas verificações em todo Pull Request e em pushes para `main`. A instalação usa `pnpm install --frozen-lockfile`, e o `pnpm-lock.yaml` deve permanecer sincronizado com o `package.json`. Consulte `docs/github-governance.md` para o fluxo de branches, revisão e proteção recomendada da `main`.
+O workflow `.github/workflows/ci.yml` está versionado e pode ser acionado por PR e push na main. Nesta frente documental, não acionar CI nem deploy; executar verificações de runtime somente em ambiente autorizado e registrar resultados. A instalação usa `pnpm install --frozen-lockfile`, e o `pnpm-lock.yaml` deve permanecer sincronizado com o `package.json`. Consulte `docs/github-governance.md` para o fluxo de branches, revisão e proteção recomendada da `main`.
 
-## Preparar o Supabase
+## Preparar o Supabase — somente ambiente novo e isolado
+
+**A recuperação do banco original foi encerrada em 24/11/2026.** Não executar os comandos de bootstrap, push ou seed abaixo no banco recuperado. Para retomar, use configuração existente validada e preserve os dados.
 
 As migrations em `supabase/migrations` criam as tabelas, funções atômicas de check-in, índices contra duplicidade e políticas RLS. O arquivo `supabase/seed.sql` usa apenas dados sintéticos para desenvolvimento; contatos e inscrições reais devem ser importados diretamente na aplicação autenticada.
 
