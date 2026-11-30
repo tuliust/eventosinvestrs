@@ -9,3 +9,7 @@ Este arquivo histórico não é fonte normativa. Os documentos antigos podem con
 - [Encerramento da recuperação em 24/11](https://github.com/tuliust/eventosinvestrs/blob/4fc0f0189344a3cca6699ea9f1baddd5afdfaf43/ENCERRAMENTO_RECUPERACAO_2026-11-24.md).
 
 Originais preservados por commits imutáveis e, quando não editados, nos caminhos existentes. Não duplicar material sensível no repositório público; arquivar anexos e evidências internas em destino privado. Blobs Git não equivalem a SHA-256 de backup restaurável. Manifesto SHA-256 e backup documental definitivo requerem conferência dos bytes.
+
+## Verificação dos originais
+
+14/14 origens recuperadas em base64; SHA-1 do objeto Git recalculado e idêntico ao original, SHA-256 calculado dos mesmos bytes. [Manifesto de origens SHA-256](MANIFESTO_ORIGENS_SHA256.tsv). As versões ficam referenciadas por commit, sem replicar material histórico no repositório público. A cópia externa privada dos bytes e o teste de restauração permanecem separados.

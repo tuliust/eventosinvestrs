@@ -2,7 +2,7 @@
 
 30/11/2026 — estados e dependências individuais permanecem no controle operacional.
 
-1. Prioridade Frente 01: validar a reorganização temática, referências, originais, manifesto SHA-256 privado e adoção na main. INV-014 permanece em revisão até cumprimento dos critérios; integração técnica global INV-015 é independente.
+1. Prioridade Frente 01: validar a reorganização temática, referências, originais, manifesto SHA-256 das origens (14/14 conferidas), backup externo privado e adoção na main. INV-014 permanece em revisão até cumprimento dos critérios; integração técnica global INV-015 é independente.
 2. Reconciliar infraestrutura, histórico de schema e contratos; não alterar dados durante diagnóstico.
 3. Validar correções com dados sintéticos, mock de integrações e testes de autorização.
 4. Homologar o preview independente, preservar o Guia de Boas-vindas e preparar rollback.
