@@ -169,6 +169,8 @@ Deno.serve(async (req) => {
     const file = form.get("file")
     const action = String(form.get("action") || "preview")
     const mode = String(form.get("mergeMode") || "fill_missing")
+    if (action !== "preview" && action !== "import") return reply({ error: "Ação inválida." }, 400)
+    if (mode !== "fill_missing" && mode !== "overwrite") return reply({ error: "Modo de mesclagem inválido." }, 400)
     if (!(file instanceof File)) return reply({ error: "Selecione uma planilha Excel." }, 400)
     if (file.size > MAX) return reply({ error: "O arquivo excede 20 MB." }, 400)
 
@@ -176,19 +178,29 @@ Deno.serve(async (req) => {
     const resolutionsRaw = form.get("resolutions")
     if (typeof resolutionsRaw === "string" && resolutionsRaw) {
       try {
-        resolutions = JSON.parse(resolutionsRaw)
+        const parsed: unknown = JSON.parse(resolutionsRaw)
+        if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) throw new Error("Decisões inválidas")
+        for (const value of Object.values(parsed)) {
+          if (!value || typeof value !== "object" || Array.isArray(value)) throw new Error("Decisão inválida")
+          const decision = value as { action?: unknown; organizationId?: unknown }
+          if (decision.action !== "create" && decision.action !== "merge") throw new Error("Ação inválida")
+          if (decision.action === "merge" && (typeof decision.organizationId !== "string" || !decision.organizationId.trim())) throw new Error("Organização inválida")
+        }
+        resolutions = parsed as typeof resolutions
       } catch {
         return reply({ error: "As decisões de mesclagem são inválidas." }, 400)
       }
     }
 
     const items = parse(await file.arrayBuffer())
-    const [{ data: existing }, { data: segments }, { data: subsegments }, { data: orgTypes }] = await Promise.all([
+    const reads = await Promise.all([
       admin.from("organizations").select("*"),
       admin.from("segments").select("id,name,segment_type"),
       admin.from("subsegments").select("id,segment_id,name"),
       admin.from("organization_types").select("id,name"),
     ])
+    if (reads.some(result => result.error || !Array.isArray(result.data))) return reply({ error: "Não foi possível consultar os dados necessários à importação." }, 503)
+    const [{ data: existing }, { data: segments }, { data: subsegments }, { data: orgTypes }] = reads
     const organizations = existing || []
     const organizationsById = new Map(organizations.map((organization) => [organization.id, organization]))
     const segmentMap = new Map((segments || []).map((item) => [key(item.name), item]))
