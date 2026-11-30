@@ -42,9 +42,12 @@ Deno.serve(async (req: Request) => {
   const authHeader = req.headers.get("Authorization")
   if (!authHeader) return json({ error: "Unauthorized" }, 401)
 
-  const url = Deno.env.get("SUPABASE_URL")!
-  const serviceKey = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!
-  const anonKey = Deno.env.get("SUPABASE_ANON_KEY") || ""
+  const url = Deno.env.get("SUPABASE_URL")?.trim()
+  const serviceKey = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")?.trim()
+  const anonKey = Deno.env.get("SUPABASE_ANON_KEY")?.trim()
+  if (!url || !serviceKey || !anonKey) {
+    return json({ error: "Configuração do serviço indisponível." }, 503)
+  }
 
   const admin = createClient(url, serviceKey, {
     auth: { autoRefreshToken: false, persistSession: false },
@@ -81,7 +84,7 @@ Deno.serve(async (req: Request) => {
   if (Object.keys(patch).length === 0)
     return json({ error: "Nenhuma configuração válida para salvar." }, 400)
 
-  const userClient = createClient(url, anonKey || serviceKey, {
+  const userClient = createClient(url, anonKey, {
     global: { headers: { Authorization: authHeader } },
     auth: { autoRefreshToken: false, persistSession: false },
   })
