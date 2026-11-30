@@ -1,9 +1,10 @@
-# Índice da consolidação documental
+# Índice de continuidade
 
-Esta área contém candidatos de documentação preparados em branch isolada a partir de `main`, em 29/11/2026. Os documentos descrevem o escopo e os limites verificados; não substituem registros técnicos especializados nem status oficiais do checklist.
+30/11/2026 — documentação preparada em branch isolada; integração e homologação pendentes.
 
-- [Guia canônico candidato](GUIA_CANONICO.md)
-- [Roadmap documental](ROADMAP.md)
-- [Mapa de correspondência e preservação](MAPA_CORRESPONDENCIA.md)
+- [Guia de continuidade](GUIA_CANONICO.md)
+- [Contrato operacional](CONTRATO_OPERACIONAL.md)
+- [Roadmap](ROADMAP.md)
+- [Mapa de fontes](MAPA_CORRESPONDENCIA.md)
 
-**Status:** candidato para revisão. Não integrado à `main`. Originais, ADRs, contratos, relatórios e runbooks existentes permanecem em seus caminhos originais.
+Documentos originais preservados. O índice não substitui contratos especializados nem o controle operacional.
