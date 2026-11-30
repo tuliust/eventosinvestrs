@@ -1,10 +1,11 @@
-# Índice de continuidade
+# Continuidade e evidências documentais
 
-30/11/2026 — documentação preparada em branch isolada; integração e homologação pendentes.
+A entrada principal é o [índice canônico e instruções permanentes](../README.md). Esta pasta contém referências complementares:
 
-- [Guia de continuidade](GUIA_CANONICO.md)
-- [Contrato operacional](CONTRATO_OPERACIONAL.md)
+- [Guia de retomada](GUIA_CANONICO.md)
+- [Contrato operacional e matriz de aceite](CONTRATO_OPERACIONAL.md)
 - [Roadmap](ROADMAP.md)
-- [Mapa de fontes](MAPA_CORRESPONDENCIA.md)
+- [Auditoria e mapa de fontes](MAPA_CORRESPONDENCIA.md)
+- [Histórico](../historico/README.md)
 
-Documentos originais preservados. O índice não substitui contratos especializados nem o controle operacional.
+Documentos organizados em branch não equivalem a integração na main nem homologação funcional.

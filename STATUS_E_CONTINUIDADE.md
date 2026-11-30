@@ -1,4 +1,6 @@
-# Eventos Invest RS — Estado do projeto e guia de continuidade
+# Eventos Invest RS — Estado do projeto e guia de continuidade (registro histórico)
+
+> **SUPERADO como instrução de retomada em 24/11/2026.** A recuperação funcional local do Supabase original foi encerrada, demo-case foi removida e a leitura/login local confirmados. Não executar as instruções antigas de recriar demo, novo banco, importações ou publicação. Consulte [índice vigente](docs/README.md) e [histórico consolidado](docs/historico/HISTORICO_DO_PROJETO.md). O relato abaixo é preservado como fotografia do case anterior, não estado atual.
 
 > **Status (23/11/2026): STANDBY — case de portfólio concluído.**
 >

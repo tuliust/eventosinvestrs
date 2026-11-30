@@ -1,4 +1,6 @@
-# Recuperação do projeto Eventos / Bem-vindo
+# Recuperação do projeto Eventos / Bem-vindo (registro histórico)
+
+> Registro da reconstrução de setembro de 2026. A recuperação funcional local posterior está encerrada em 24/11/2026. As informações sobre publicação e configuração abaixo são históricas; não executar procedimentos de recuperação novamente. Consulte [documentação vigente](docs/README.md) e [histórico consolidado](docs/historico/HISTORICO_DO_PROJETO.md).
 
 Este repositório foi reconstruído a partir do snapshot `eventos-main(2).zip` fornecido em 23/09/2026. O arquivo ZIP registra o identificador de origem `8613028b8f392ccbb0bccb33d7f61aca7d34b637`.
 
