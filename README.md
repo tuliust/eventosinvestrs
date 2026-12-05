@@ -82,3 +82,7 @@ O check-in e sua reversão passam pelas funções de banco correspondentes. O us
 - Supabase identificado: projeto `Mailing` (`kcixoybbxcogpqlgeaoi`)
 
 Consulte `RECOVERY.md` para a rastreabilidade da reconstrução.
+
+## Ciclo reduzido PROJETOS 2027 — checkpoint 05/12/2026
+
+[Plano operacional vigente](https://github.com/tuliust/projetos2027-automation/blob/main/RETOMADA.md). Na base bbd17c3: instalação, typecheck, lint, 34 testes e build locais aprovados; audit produção 3/completo 32. Candidato final: react-router-dom 7.18.7, Vite 8.4.0, Vitest 4.1.12 e overrides transitivos dirigidos; pnpm lockfile resolvido e audit completo zero em sandbox sem scripts. Revalidar com pnpm 10.34.3, frozen-lockfile, auditorias, typecheck, lint, test e build. Supabase inativo e Vercel historicamente vinculada ao repositório legado; preservar página de boas-vindas e não alterar vínculo/domínios nem publicar sem preview, rollback e aceite. Não enviar convites reais. Main preservada.
