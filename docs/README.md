@@ -1,5 +1,7 @@
 # Eventos Invest RS — índice canônico e instruções permanentes
 
+> **Navegação vigente — 10/12/2026.** O [guia canônico](consolidacao/GUIA_CANONICO.md) concentra o fechamento de 10/12, incluindo sincronização com LFS preservado, arquivo documental e worktrees. Consultar [desenvolvimento e QA](GUIA_DESENVOLVIMENTO.md) para procedimentos, [roadmap](consolidacao/ROADMAP.md) para frentes futuras e [histórico](historico/README.md) para evidências anteriores. Preview 2027 e publicação legada permanecem separados.
+
 > **Ciclo reduzido — 05/12/2026.** Para execução atual, consultar o [checkpoint no README](../README.md#ciclo-reduzido-projetos-2027--checkpoint-05122026) e o [plano central vigente](https://github.com/tuliust/projetos2027-automation/blob/main/RETOMADA.md). As revisões, baselines e roadmaps abaixo permanecem referências históricas e temáticas; não são ordens para retomar escopo ampliado. Candidato de segurança auditado no lockfile, com validação Windows e aceite pendentes. Sem alterações de banco ou produção nesta rodada.
 
 Revisão de 30/11/2026, baseline da aplicação `43d6bf39f66d152bf57abbb256565061a4cf56e7`; pacote documental anterior `a875ee36a73fb8684baf50d656157d06d9c5bd42`. Recuperação funcional local encerrada em 24/11; produção principal e fluxos mutáveis não homologados. A revisão está em branch documental, sem alteração do aplicativo.
