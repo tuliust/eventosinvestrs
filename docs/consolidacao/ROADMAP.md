@@ -1,12 +1,15 @@
 # Roadmap operacional
 
-30/11/2026 — estados e dependências individuais permanecem no controle operacional.
+**Corte: 11/12/2026.** Estado detalhado e evidências sensíveis permanecem na gestão privada. O [guia de continuidade](GUIA_CANONICO.md) contém a fotografia técnica.
 
-1. Prioridade Frente 01: validar a reorganização temática, referências, originais, manifesto SHA-256 das origens (14/14 conferidas), backup externo privado e adoção na main. INV-014 permanece em revisão até cumprimento dos critérios; integração técnica global INV-015 é independente.
-2. Reconciliar infraestrutura, histórico de schema e contratos; não alterar dados durante diagnóstico.
-3. Validar correções com dados sintéticos, mock de integrações e testes de autorização.
-4. Homologar o preview independente, preservar o Guia de Boas-vindas e preparar rollback.
-5. Integrar/publicar somente após gates; regularizar domínio principal e validar fluxos.
-6. Certificar backup definitivo e relatório de encerramento.
+| Ordem | Frente | Situação / critério |
+|---|---|---|
+| 1 | Documentação canônica | Revisar diff e referências, preservar originais; integração sujeita aos gates de governança |
+| 2 | Qualidade automatizada | 50 testes aprovados na base auditada; manter distinção entre mock e backend real |
+| 3 | Segurança e autorização | Homologação isolada em andamento; concluir regressões e revisão privada antes de release |
+| 4 | Banco e integrações | Testar Auth, RPC, persistência, check-in concorrente, Storage, CMS e Edge Functions com fixtures; sem efeitos externos |
+| 5 | Preview independente | Validar backend isolado, SHA, runtime, proteção e rollback; não usar Mailing real |
+| 6 | Domínio e release | Planejar regularização do domínio principal, preservar Guia público; aprovação específica antes de qualquer mudança |
+| 7 | Encerramento | Reconciliar evidências e lacunas de backup, sem gerar novos artefatos não autorizados |
 
-Não considerar preview READY, leitura estática ou preparação documental como homologação. A recuperação funcional local está encerrada desde 24/11; não reabrir. PRs de recuperação e de correções técnicas continuam independentes. Conferir [issue #2](https://github.com/tuliust/eventosinvestrs/issues/2) e [guia de desenvolvimento](../GUIA_DESENVOLVIMENTO.md) antes de qualquer integração ou publicação. Não alterar o Guia de Boas-vindas por conveniência.
+A recuperação de 24/11 não deve ser reaberta. READY, HTTP 200, build e testes mock não constituem homologação integral. A [versão anterior do roadmap](https://github.com/tuliust/eventosinvestrs/blob/96b01fe85b4713f5c240519f585b34fe10be4b7c/docs/consolidacao/ROADMAP.md) preserva o planejamento histórico. Ver [contrato operacional](CONTRATO_OPERACIONAL.md) e [governança Git](../github-governance.md).

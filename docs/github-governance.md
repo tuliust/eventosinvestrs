@@ -1,6 +1,6 @@
 # Governança do GitHub
 
-**Atualização de 30/11/2026:** a frente documental precede a execução técnica ordinária. Não acionar CI ou deploy apenas para reorganizar Markdown. Os requisitos de proteção descritos abaixo são recomendações/fluxo técnico, não prova de ruleset configurado. Usar revisão de diff, validações documentais, branch candidata e registro de evidências. Para integração técnica, verificar gates vigentes e gatilhos; não dispensar testes nem contornar proteção. A criação de PR pode acionar o workflow existente.
+**Atualização de 11/12/2026:** a frente documental precede a execução técnica ordinária. Não acionar CI ou deploy apenas para reorganizar Markdown. Os requisitos de proteção descritos abaixo são recomendações/fluxo técnico, não prova de ruleset configurado. Usar revisão de diff, validações documentais, branch candidata e registro de evidências. Para integração técnica, verificar gates vigentes e gatilhos; não dispensar testes nem contornar proteção. A criação de PR aciona o workflow existente; não abrir PR documental até autorização para CI. Uma branch candidata não é integração. Conferir vínculos e regras de deployment antes de criar a branch. Não publicar evidências privadas em branches, commits, issues ou PRs públicos.
 
 ## Fluxo obrigatório
 
@@ -8,7 +8,7 @@ A branch `main` representa o código integrado e não deve receber desenvolvimen
 
 Toda alteração deve seguir este fluxo:
 
-1. atualizar a `main` local;
+1. conferir árvore, branch e SHA; atualizar refs com `git fetch origin --no-prune --no-prune-tags`, sem descartar trabalho local;
 2. criar uma branch a partir da `main`;
 3. implementar e validar a alteração;
 4. abrir Pull Request para `main`;
@@ -22,7 +22,8 @@ Use os prefixos abaixo para novas branches técnicas; preserve as branches docum
 
 - `feature/<descricao>` — novas funcionalidades;
 - `fix/<descricao>` — correções;
-- `chore/<descricao>` — infraestrutura, dependências, CI, documentação e manutenção.
+- `chore/<descricao>` — infraestrutura, dependências, CI e manutenção;
+- `docs/<descricao>` — revisão exclusivamente documental.
 
 Exemplos:
 

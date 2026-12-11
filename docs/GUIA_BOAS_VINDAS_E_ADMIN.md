@@ -8,7 +8,7 @@ Preservar conteúdo publicado, mídia e domínio existente. Testar edição, pre
 
 ## Administração da plataforma
 
-[settingsApi](../src/lib/settingsApi.ts) lê app_settings, preferências do usuário, usuários, templates e auditoria; usa admin-settings, admin-users e admin-maintenance para operações administrativas. Convites e recuperação podem produzir efeitos reais, manutenção pode alterar dados. Não executar durante auditoria documental.
+[settingsApi](../src/lib/settingsApi.ts) lê app_settings, preferências do usuário, usuários, templates e auditoria; usa admin-settings, admin-users e admin-maintenance para operações administrativas. Convites e recuperação podem produzir efeitos reais, manutenção pode alterar dados. O código de admin-users tem fluxos administrativos de convite e atualização de acesso; sua existência não comprova que grants, execução e autorização efetiva estejam homologados. Validar em ambiente isolado antes de usar; provisionamento deve exigir aprovação explícita. Não executar durante auditoria documental.
 
 A fonte especializada [persistência](configuracoes-persistencia.md) e [contrato admin-settings](../supabase/functions/admin-settings/README.md) exigem confirmação server-side e releitura do patch. Campos versionados incluem parâmetros de evento, capacidade, walk-in, duplicidade, reversão, feedback e atualização. Preferências individuais não são configurações globais. Verificar status admin ativo, campos permitidos, falhas e auditoria. Candidato de correção de administração em PR separada precisa de validação e integração próprias.
 
