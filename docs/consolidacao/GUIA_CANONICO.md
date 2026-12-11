@@ -1,28 +1,30 @@
-# Invest RS — Plataforma de Eventos — guia de continuidade
+# Invest RS — Guia de continuidade
 
-**30/11/2026.** Base: main `43d6bf39f66d152bf57abbb256565061a4cf56e7`. Recuperação local encerrada em 24/11/2026, com banco original. Não reabrir recuperação ou recriar dados. Produção e domínio principal devem ser homologados separadamente.
+**Corte operacional: 11/12/2026.** Base auditada do código: `96b01fe85b4713f5c240519f585b34fe10be4b7c`. Esta fotografia não certifica o estado futuro dos serviços. A [documentação por assunto](../README.md) define as responsabilidades e o [roadmap](ROADMAP.md) registra os próximos gates.
 
-## Fontes por assunto
+## Estado observado
 
-Consultar o [índice canônico e instruções permanentes](../README.md), que concentra responsabilidades temáticas, e o [histórico](../historico/README.md). Não replicar o índice neste guia.
+| Frente | Evidência no corte | Limite |
+|---|---|---|
+| Recuperação | Encerrada em 24/11/2026 | Não repetir reconstrução |
+| GitHub e Windows | main `96b01fe`, sincronizados no preflight de QA | Revalidar antes de operar |
+| Legado | Vercel `eventos`, origem histórica `8613028`; Guia público HTTP 200 no teste de 10/12 | Não equivale a homologação da plataforma principal |
+| Domínio principal | Apex e www responderam HTTP 404 em 10/12 | Regularização depende de autorização |
+| Preview 2027 | Deployment READY em `43d6bf3`, acesso protegido; sem backend efetivo configurado no build inspecionado | 16 commits atrás da base auditada; não conectar ao Mailing real |
+| Banco original | Ativo no diagnóstico; 41 versões de migration conferidas | Não declarar equivalência semântica integral |
+| QA automatizado | Typecheck, lint e build aprovados; 34 Vitest + 16 Playwright com backend mock; auditorias de dependências sem vulnerabilidades conhecidas | Não equivale a homologação integral |
+| QA PostgreSQL | Schema original exercitado com dados sintéticos; testes de autorização e evolução experimental em andamento | Alterações de laboratório não integram a main nem constituem release |
 
 ## Continuidade
-O sistema de eventos e o Guia de Boas-vindas compartilham a mesma codebase; não criar fork ou backend independente para o guia. Verificar Git, ambiente, configuração e autorização antes de operar; preservar a publicação existente. Usar instância isolada e dados sintéticos para testes de escrita e integrações. Código e schema efetivo prevalecem sobre documentos históricos; não executar migrations, seeds ou importações automaticamente. A revisão documental não autoriza publicação.
 
-[Contrato operacional](CONTRATO_OPERACIONAL.md) · [Roadmap](ROADMAP.md) · [Mapa de fontes](MAPA_CORRESPONDENCIA.md).
+Preservar o Mailing original, os domínios e a publicação de Boas-vindas. Não criar fork ou backend independente para o guia. A experiência compartilha a codebase; os ambientes de publicação não são intercambiáveis.
 
-## Checkpoint organizacional — 08/12/2026
+Consultar a documentação privada para o ponto exato de retomada, evidências de segurança, procedimentos experimentais e decisões de autorização. Não reproduzir dados pessoais, achados sensíveis, configurações privadas ou logs neste repositório público. O diagnóstico e a correção de um ambiente não autorizam publicar ou modificar outro.
 
-- A main antes deste complemento estava em `2315ae1`; preview 2027 preservado em `43d6bf3` e site legado em `8613028` ligado a outro repositório. Não publicar para igualar SHAs. O vínculo efetivo de banco por deploy continua sem comprovação; o identificador genérico da configuração versionada não identifica o banco remoto. O Mailing original permanece inativo.
-- Os bundles históricos e manifestos do corte de 25/11 não demonstram cobertura de `2315ae1`. Manter três branches com commits exclusivos e três candidatas sem exclusivos até revisão local, inclusive o PR #1 em rascunho.
-- A decisão de publicação depende de build, lockfile e testes isolados das funções alteradas, sem importar dados reais. [Issue #5](https://github.com/tuliust/eventosinvestrs/issues/5#issuecomment-7527551198).
+Antes de agir, conferir SHA, diretório, ambiente, escopo e autorização. Não repetir testes aprovados por conveniência, executar migrations remotas, importar dados reais, criar backups ou recursos pagos sem autorização. Usar [desenvolvimento e QA](../GUIA_DESENVOLVIMENTO.md) e [contrato operacional](CONTRATO_OPERACIONAL.md).
 
-## Fechamento organizacional — 10/12/2026
+## Histórico
 
-Este checkpoint complementa e prevalece sobre pendências organizacionais datadas de 08/12. O corte refere-se à auditoria Windows, não a um novo deploy.
+Os checkpoints de 30/11, 08/12 e 10/12 estão preservados na [versão anterior deste guia](https://github.com/tuliust/eventosinvestrs/blob/96b01fe85b4713f5c240519f585b34fe10be4b7c/docs/consolidacao/GUIA_CANONICO.md) e no [histórico consolidado](../historico/HISTORICO_DO_PROJETO.md). Os registros de worktrees, arquivo documental e bundles não comprovam cobertura do HEAD atual. Preservar os artefatos existentes; não limpar automaticamente.
 
-- Fast-forward local `2315ae1` → `9c2a791` concluído com Git LFS e hook post-merge preservados; árvore limpa no corte auditado. CI anterior de PR e main aprovado.
-- Dois registros de worktree obsoletos removidos após validar caminhos ausentes, metadados e objetos alcançáveis. Um worktree principal permaneceu e refs não foram alteradas. Três branches candidatas verificadas e mantidas.
-- ZIP documental e manifesto arquivados juntos e hashes conferidos. Nenhum bundle localizado na varredura local; históricos remotos confirmados por metadados, sem nova prova de cobertura de `9c2a791`.
-- Preview 2027 e site legado são frentes distintas. Vínculo efetivo do banco e testes isolados ainda pendentes; não importar dados reais nem publicar para igualar SHAs.
-- Novos bundles não autorizados nesta etapa. Preservar backups existentes e arquivos únicos. Não publicar nem alterar dados ou configuração apenas para integrar documentação.
+[Mapa de fontes](MAPA_CORRESPONDENCIA.md) · [Roadmap](ROADMAP.md) · [Issue técnica #2](https://github.com/tuliust/eventosinvestrs/issues/2).

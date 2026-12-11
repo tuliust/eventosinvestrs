@@ -1,6 +1,6 @@
 # Arquitetura técnica
 
-Baseline de inspeção: `a875ee36a73fb8684baf50d656157d06d9c5bd42`, código da main recuperada `43d6bf3`. Leitura estática, não teste de execução.
+Baseline de inspeção: `a875ee36a73fb8684baf50d656157d06d9c5bd42`, código da main recuperada `43d6bf3`. Leitura estática histórica; a base técnica auditada em 10–11/12 é `96b01fe`. Consultar o [estado vigente](consolidacao/GUIA_CANONICO.md) para evidências posteriores; não inferir paridade de deployments.
 
 ## Stack e organização
 

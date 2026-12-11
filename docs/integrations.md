@@ -12,7 +12,7 @@ Nenhuma credencial Beehiiv é exposta ao navegador.
 
 ### Secrets no Supabase
 
-Configure na área de Edge Functions / Secrets:
+Somente para um ambiente autorizado, configure na área de Edge Functions / Secrets (não configurar ou ler valores reais durante QA documental):
 
 - `BEEHIIV_API_KEY`
 - `BEEHIIV_PUBLICATION_ID`

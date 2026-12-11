@@ -1,10 +1,6 @@
 # Eventos Invest RS — índice canônico e instruções permanentes
 
-> **Navegação vigente — 10/12/2026.** O [guia canônico](consolidacao/GUIA_CANONICO.md) concentra o fechamento de 10/12, incluindo sincronização com LFS preservado, arquivo documental e worktrees. Consultar [desenvolvimento e QA](GUIA_DESENVOLVIMENTO.md) para procedimentos, [roadmap](consolidacao/ROADMAP.md) para frentes futuras e [histórico](historico/README.md) para evidências anteriores. Preview 2027 e publicação legada permanecem separados.
-
-> **Ciclo reduzido — 05/12/2026.** Para execução atual, consultar o [checkpoint no README](../README.md#ciclo-reduzido-projetos-2027--checkpoint-05122026) e o [plano central vigente](https://github.com/tuliust/projetos2027-automation/blob/main/RETOMADA.md). As revisões, baselines e roadmaps abaixo permanecem referências históricas e temáticas; não são ordens para retomar escopo ampliado. Candidato de segurança auditado no lockfile, com validação Windows e aceite pendentes. Sem alterações de banco ou produção nesta rodada.
-
-Revisão de 30/11/2026, baseline da aplicação `43d6bf39f66d152bf57abbb256565061a4cf56e7`; pacote documental anterior `a875ee36a73fb8684baf50d656157d06d9c5bd42`. Recuperação funcional local encerrada em 24/11; produção principal e fluxos mutáveis não homologados. A revisão está em branch documental, sem alteração do aplicativo.
+**Revisão documental: 11/12/2026.** Base técnica auditada: `96b01fe85b4713f5c240519f585b34fe10be4b7c`. O [guia de continuidade](consolidacao/GUIA_CANONICO.md) concentra o estado operacional datado. O [histórico](historico/README.md) preserva os checkpoints anteriores; os documentos temáticos não devem duplicar o estado operacional.
 
 | Documento | Responsabilidade exclusiva |
 |---|---|
@@ -30,7 +26,7 @@ Decisões aprovadas definem requisitos, código versionado demonstra implementa�
 
 ## Instruções permanentes
 
-Trabalhar exclusivamente em tuliust/eventosinvestrs. Ler este índice e os documentos temáticos relevantes, conferir Git, SHA, ambiente e escopo. Plataforma e Guia de Boas-vindas compartilham codebase e backend; preservar ambos. Recuperação local já encerrada, demo-case removida: não criar novo banco para substituir o original, importar mocks ou reaplicar migrations. Não imprimir segredos, mailing, arquivos de importação ou dados pessoais. Operações de check-in, convites, importações, administração e comunicação externa têm efeitos; QA somente sintético e isolado. Não acionar CI ou deploy apenas por documentação; verificar gatilhos e autorização. Usar conectores e VS Code manual quando necessário; não depender de Codex nem pressupor servidor de desenvolvimento aberto.
+Trabalhar exclusivamente em tuliust/eventosinvestrs. Ler este índice e os documentos temáticos relevantes, conferir Git, SHA, ambiente e escopo. Plataforma e Guia de Boas-vindas compartilham codebase e backend; preservar ambos. Recuperação local já encerrada, demo-case removida: não criar novo banco para substituir o original, importar mocks ou reaplicar migrations. Não imprimir segredos, mailing, arquivos de importação ou dados pessoais. Operações de check-in, convites, importações, administração e comunicação externa têm efeitos; QA somente sintético e isolado. Não acionar CI ou deploy apenas por documentação; verificar gatilhos, vínculo Git/Vercel e autorização antes de criar branch ou PR. A abertura de PR aciona o CI atual. Usar conectores e VS Code manual quando necessário; não depender de Codex nem pressupor servidor de desenvolvimento aberto.
 
 Atualizar apenas o documento responsável por cada assunto, registrar decisões superadas no histórico, preservar originais e evidências. Não criar novos guias mestres redundantes. Registrar resultado e limites por ID no controle privado.
 
