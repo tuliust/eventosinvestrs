@@ -2,7 +2,7 @@
 
 ## Identidade e baseline
 
-O Supabase original é Mailing, ref kcixoybbxcogpqlgeaoi. Recuperação funcional local encerrada em 24/11/2026, não reconstruir por conveniência. Na [evidência de encerramento](https://github.com/tuliust/eventosinvestrs/blob/4fc0f0189344a3cca6699ea9f1baddd5afdfaf43/ENCERRAMENTO_RECUPERACAO_2026-11-24.md), 41 migrations Git e 41 no histórico remoto coincidiam. Não confundir correspondência histórica com verificação viva. Em 10–11/12, a auditoria focal confirmou o banco ativo e as 41 versões remotas; o laboratório separado reproduziu o schema original. A evolução local ainda não integra esta base versionada. Não divulgar resultados sensíveis; consultar evidência privada.
+O Supabase original é Mailing, ref kcixoybbxcogpqlgeaoi. Recuperação funcional local encerrada em 24/11/2026, não reconstruir por conveniência. Na [evidência de encerramento](https://github.com/tuliust/eventosinvestrs/blob/4fc0f0189344a3cca6699ea9f1baddd5afdfaf43/ENCERRAMENTO_RECUPERACAO_2026-11-24.md), 41 migrations Git e 41 no histórico remoto coincidiam. Não confundir correspondência histórica com verificação viva. Em 10–11/12, a auditoria focal confirmou o banco ativo e as 41 versões remotas; o laboratório separado reproduziu o schema original. A evolução local foi preservada no fechamento do laboratório de 11/12; não integra esta base versionada nem foi aplicada ao Mailing. A organização não autoriza reaplicar SQL ou reiniciar serviços. Não divulgar resultados sensíveis; consultar evidência privada e o [guia de continuidade](consolidacao/GUIA_CANONICO.md).
 
 ## Domínios do schema
 

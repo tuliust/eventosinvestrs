@@ -2,6 +2,8 @@
 
 ## Retomada
 
+O [checkpoint de organização](consolidacao/GUIA_CANONICO.md) registra a main `50e6614` alinhada e a rodada de laboratório encerrada. Os comandos abaixo são referências para demanda futura autorizada, não etapas a repetir nesta organização. Preservar serviços QA parados, arquivos e evidências locais. Limpeza suspensa; não iniciar Docker, reinstalar dependências, executar testes, migrations ou publicar para confirmar um resultado já registrado.
+
 A recuperação funcional local está encerrada desde 24/11/2026: build e sete grupos de navegação/login/leitura foram confirmados pelo responsável no banco original. Não reabrir recuperação, recriar demonstração ou copiar credenciais. Consultar [histórico](historico/HISTORICO_DO_PROJETO.md) e [issue de homologação #2](https://github.com/tuliust/eventosinvestrs/issues/2).
 
 Antes de operar, verificar diretório, SHA, branch, status e referências remotas. Não descartar trabalho local. Em ambiente autorizado e isolado, scripts declarados no package.json:
