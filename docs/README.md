@@ -1,6 +1,6 @@
 # Eventos Invest RS — índice canônico e instruções permanentes
 
-**Revisão documental: 11/12/2026.** Base técnica auditada: `96b01fe85b4713f5c240519f585b34fe10be4b7c`. O [guia de continuidade](consolidacao/GUIA_CANONICO.md) concentra o estado operacional datado. O [histórico](historico/README.md) preserva os checkpoints anteriores; os documentos temáticos não devem duplicar o estado operacional.
+**Revisão documental: 11/12/2026.** Base técnica auditada: `96b01fe85b4713f5c240519f585b34fe10be4b7c`; checkpoint Git/Windows posterior: `50e6614`, exclusivamente documental. Não repetir a auditoria para igualar essas referências. O [guia de continuidade](consolidacao/GUIA_CANONICO.md) concentra o estado operacional datado. O [histórico](historico/README.md) preserva os checkpoints anteriores; os documentos temáticos não devem duplicar o estado operacional.
 
 | Documento | Responsabilidade exclusiva |
 |---|---|
